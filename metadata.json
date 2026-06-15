@@ -1,0 +1,6 @@
+{
+  "name": "LocalChatApp",
+  "description": "Offline local chat application using LiteRT-LM on-device LLM inference in Android with Compose and MVVM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
